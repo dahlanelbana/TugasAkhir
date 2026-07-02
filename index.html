@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio Saya</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+}
+
+header{
+
+background:linear-gradient(135deg,#2563eb,#0ea5e9);
+
+color:white;
+
+padding:50px 20px;
+
+text-align:center;
+
+}
+
+header img{
+
+width:170px;
+
+height:170px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:5px solid white;
+
+margin-bottom:20px;
+
+}
+
+header h1{
+
+font-size:35px;
+
+}
+
+header p{
+
+margin-top:10px;
+
+font-size:18px;
+
+}
+
+section{
+
+padding:40px;
+
+max-width:1000px;
+
+margin:auto;
+
+}
+
+.card{
+
+background:white;
+
+padding:25px;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+margin-bottom:30px;
+
+}
+
+h2{
+
+margin-bottom:20px;
+
+color:#2563eb;
+
+}
+
+ul{
+
+padding-left:20px;
+
+}
+
+.skills{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:10px;
+
+}
+
+.skill{
+
+background:#2563eb;
+
+color:white;
+
+padding:10px 18px;
+
+border-radius:30px;
+
+}
+
+.filter{
+
+margin-bottom:20px;
+
+}
+
+.filter button{
+
+padding:10px 18px;
+
+border:none;
+
+border-radius:8px;
+
+margin:5px;
+
+cursor:pointer;
+
+background:#2563eb;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.filter button:hover{
+
+background:#1d4ed8;
+
+}
+
+.project{
+
+background:#f1f5f9;
+
+padding:20px;
+
+border-radius:10px;
+
+margin-bottom:15px;
+
+}
+
+input{
+
+width:100%;
+
+padding:12px;
+
+margin-top:10px;
+
+margin-bottom:10px;
+
+border:1px solid #ccc;
+
+border-radius:8px;
+
+}
+
+textarea{
+
+width:100%;
+
+padding:12px;
+
+margin-top:10px;
+
+border:1px solid #ccc;
+
+border-radius:8px;
+
+height:120px;
+
+}
+
+button.submit{
+
+background:#16a34a;
+
+color:white;
+
+padding:12px 20px;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+margin-top:15px;
+
+}
+
+#error{
+
+color:red;
+
+margin-top:10px;
+
+font-weight:bold;
+
+}
+
+footer{
+
+text-align:center;
+
+padding:30px;
+
+background:#2563eb;
+
+color:white;
+
+margin-top:40px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkqVauj1lDlVAvM06eRyq50v0END9YHiIKzgUaZt7iFg&s=10" alt="Foto">
+
+<h1>
+
+M.Lathif Dahlan Al-bana
+</h1>
+
+<p>
+
+Mahasiswa Teknik Informatika yang kece dan jago Web Development.
+</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>Tentang Saya</h2>
+
+<p>
+
+Saya adalah mahasiswa Program Studi Teknik Informatika di Universitas Lampung yang memiliki minat besar dalam bidang pengembangan web, jaringan komputer, dan teknologi informasi. Saya senang mempelajari hal-hal baru serta terus mengembangkan kemampuan melalui perkuliahan, pelatihan, dan proyek-proyek sederhana yang saya kerjakan.
+
+Saya memiliki kemampuan dasar dalam HTML, CSS, JavaScript, PHP, Laravel, dan MySQL. Selain itu, saya juga tertarik mempelajari Internet of Things (IoT), jaringan komputer, serta pengembangan sistem berbasis web yang dapat memberikan solusi terhadap berbagai permasalahan di kehidupan sehari-hari.
+
+Bagi saya, setiap proyek merupakan kesempatan untuk belajar dan meningkatkan kemampuan berpikir kritis, bekerja sama, serta menyelesaikan masalah secara efektif. Ke depannya, saya berharap dapat menjadi seorang profesional di bidang teknologi informasi yang mampu menciptakan aplikasi dan sistem yang bermanfaat bagi masyarakat.
+
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Riwayat Pendidikan</h2>
+
+<ul>
+
+<li>SDIT MQ</li>
+
+<li>SMPIT AL_hijrah</li>
+
+<li>SMAQU</li>
+
+<li>Universitas Lampung</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+
+<div class="skill">CSS</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">PHP</div>
+
+<div class="skill">Laravel</div>
+
+<div class="skill">MySQL</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Project Saya</h2>
+
+<div class="filter">
+
+<button onclick="filterProject('all')">Semua</button>
+
+<button onclick="filterProject('web')">Web Dev</button>
+
+<button onclick="filterProject('iot')">Jaringan / IoT</button>
+
+<button onclick="filterProject('lain')">Lainnya</button>
+
+</div>
+
+<div class="project web">
+
+<h3>Website Portfolio</h3>
+
+<p>Website sederhana menggunakan HTML dan CSS.</p>
+
+</div>
+
+<div class="project web">
+
+<h3>Website Warnet</h3>
+
+<p>Laravel + MySQL.</p>
+
+</div>
+
+<div class="project iot">
+
+<h3>Monitoring IoT</h3>
+
+<p>ESP8266 GPS Tracking.</p>
+
+</div>
+
+<div class="project lain">
+
+<h3>Desain UI</h3>
+
+<p>Membuat desain menggunakan Figma.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Kontak</h2>
+
+<p>
+
+📧 Email :
+dahlanelbana@gmail.com
+
+</p>
+
+<p>
+
+📱 WhatsApp :
+0888888888
+
+</p>
+
+<p>
+
+📷 Instagram :
+@elan.young 
+
+</p>
+
+<p>
+
+🐱 GitHub :
+https://github.com/dahlanelbana
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Hubungi Saya</h2>
+
+<form id="form">
+
+<input
+
+type="text"
+
+id="nama"
+
+placeholder="Masukkan nama">
+
+<textarea
+
+id="pesan"
+
+placeholder="Masukkan pesan"></textarea>
+
+<div id="error"></div>
+
+<button
+
+class="submit"
+
+type="submit">
+
+Kirim
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+Portfolio © 2026
+
+</footer>
+
+<script>
+
+function filterProject(kategori){
+
+let project=document.querySelectorAll(".project");
+
+project.forEach(function(item){
+
+if(kategori=="all"){
+
+item.style.display="block";
+
+}
+
+else{
+
+if(item.classList.contains(kategori)){
+
+item.style.display="block";
+
+}
+
+else{
+
+item.style.display="none";
+
+}
+
+}
+
+});
+
+}
+
+document.getElementById("form").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+let nama=document.getElementById("nama").value.trim();
+
+let pesan=document.getElementById("pesan").value.trim();
+
+let error=document.getElementById("error");
+
+if(nama=="" || pesan==""){
+
+error.innerHTML="Nama dan pesan wajib diisi!";
+
+return;
+
+}
+
+error.style.color="green";
+
+error.innerHTML="Pesan berhasil dikirim!";
+
+});
+
+</script>
+
+</body>
+</html>
